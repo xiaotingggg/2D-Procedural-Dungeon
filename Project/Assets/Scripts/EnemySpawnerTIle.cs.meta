@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3c97933cfaf3bb14d9d6db0f17f09d08
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - enemyToSpawn: {fileID: 5536138574364518023, guid: 3363740046cf9f4438f314b5c1260727,
+      type: 3}
+  - spawnPoint: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
